@@ -5,8 +5,6 @@
 ### Agentic AI, LLM Orchestration & Healthcare Integration
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0B8F82?style=for-the-badge&logo=vercel&logoColor=white)](https://upxill.github.io/upxill/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itspolagani)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:polagani.srinivasarao@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=upxill&style=for-the-badge&color=8E2DE2&label=PROFILE+VIEWS)](https://github.com/upxill)
 
 </div>
@@ -30,14 +28,3 @@ For the full background, focus areas, tech stack, and certifications, see my por
 </div>
 
 <br>
-
-## 📫 Let's Connect
-
-I'm always up for a conversation on agentic AI systems, enterprise integration architecture, or SRE-for-AI practices.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itspolagani)
-[![Email](https://img.shields.io/badge/-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:polagani.srinivasarao@gmail.com)
-
-</div>
