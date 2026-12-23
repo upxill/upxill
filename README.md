@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi 👋, I'm Srinivasarao P
+# Hi 👋, I'm Srini
 
-### Principal Engineer,TLCP · Agentic AI, LLM Orchestration & Healthcare Integration
+### Agentic AI, LLM Orchestration & Healthcare Integration
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0B8F82?style=for-the-badge&logo=vercel&logoColor=white)](https://upxill.github.io/upxill/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itspolagani)
